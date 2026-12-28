@@ -16,6 +16,7 @@ class SpoonacularClient:
 
     def __init__(self, settings: Settings):
         self.api_key = settings.api_key
+# small cleanup
         self.base_url = settings.api_url.rstrip("/")
         self.timeout = settings.timeout
 
