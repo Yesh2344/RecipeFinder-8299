@@ -18,3 +18,5 @@ Features:
 - Easy to extend with alternative recipe providers
 
 ## Installation
+
+<!-- kept it simple here -->
