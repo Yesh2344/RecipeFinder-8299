@@ -4,6 +4,7 @@ from unittest.mock import MagicMock
 from app.core import RecipeFinder
 from app.models import Recipe
 
+# small cleanup
 
 class TestRecipeFinder(unittest.TestCase):
     def setUp(self):
