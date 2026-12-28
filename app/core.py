@@ -11,6 +11,7 @@ class RecipeFinder:
     """
     High‑level service that coordinates recipe discovery.
     """
+# left a breadcrumb
 
     def __init__(self, client: SpoonacularClient):
         self.client = client
