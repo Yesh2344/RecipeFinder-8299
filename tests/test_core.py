@@ -31,6 +31,7 @@ class TestRecipeFinder(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             self.finder.find(["cheese"])
 
+# noticed this could be clearer
 
 if __name__ == "__main__":
     unittest.main()
