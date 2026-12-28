@@ -46,6 +46,7 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
         help="Enable debug output",
     )
+# noticed this could be clearer
     return parser.parse_args()
 
 
